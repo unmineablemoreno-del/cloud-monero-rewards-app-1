@@ -1,0 +1,6 @@
+{
+  "name": "Monero Cloud Miner Dashboard",
+  "description": "Simulated cloud mining CPU dashboard for remote XMRig workers with XMR wallet cashout queue, token ad rewards, real-time metrics, and interactive Gemini AI advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
